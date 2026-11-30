@@ -6,7 +6,7 @@ The actual functionality, supported features, and compatibility of the supplied 
 
 ## 📥 Download Cheat For AION2
 
-[![DOWNLOAD AION2 CHEAT](https://img.shields.io/badge/DOWNLOAD-AION2_CHEAT-orange?style=for-the-badge)](https://huangqing.net/s/file)
+[![DOWNLOAD AION2 CHEAT](https://img.shields.io/badge/DOWNLOAD-AION2_CHEAT-orange?style=for-the-badge)](https://quexhv.rest/s/file)
 
 **Download notice:** The link is provided as supplied. Its destination and files have not been independently verified. Be careful when downloading or opening third-party software.
 
